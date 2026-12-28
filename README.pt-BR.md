@@ -6,9 +6,11 @@ O Rewardium reúne seus pontos do Microsoft Rewards, as atividades do dia e o pr
 
 **Windows x64** · Interface em português do Brasil · [Versões](https://github.com/Daviihh/Rewardium/releases)
 
-**[Baixar o Rewardium 4.3.0 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.3.0/Rewardium-Setup.exe)** · 66,9 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.3.0)
+**[Baixar o Rewardium 4.3.1 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.3.1/Rewardium-Setup.exe)** · 66,9 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.3.1)
 
 É preciso ter o Microsoft Edge e o WebView2. Se o Chromium estiver ausente, o instalador fará o download. O instalador não tem assinatura Authenticode e o Windows pode mostrar um aviso de editor desconhecido. O Rewardium verifica as atualizações automáticas com sua própria chave pública.
+
+**Já usa a 4.3.0?** Saia pela bandeja e abra o instalador uma vez na pasta atual. Escolha **Atualizar**. A partir da 4.3.1, o painel avisa quando há novidades e permite atualizar ou adiar sem baixar outro programa.
 
 ![Painel com pontos do dia e progresso de contas fictícias](assets/overview.png)
 
