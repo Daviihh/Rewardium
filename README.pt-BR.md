@@ -6,7 +6,9 @@ O Rewardium reúne seus pontos do Microsoft Rewards, as atividades do dia e o pr
 
 **Windows x64** · Interface em português do Brasil · [Versões](https://github.com/Daviihh/Rewardium/releases)
 
-O primeiro instalador público está em preparação.
+**[Baixar o Rewardium 4.3.0 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.3.0/Rewardium-Setup.exe)** · 66,9 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.3.0)
+
+É preciso ter o Microsoft Edge e o WebView2. Se o Chromium estiver ausente, o instalador fará o download. O instalador não tem assinatura Authenticode e o Windows pode mostrar um aviso de editor desconhecido. O Rewardium verifica as atualizações automáticas com sua própria chave pública.
 
 ![Painel com pontos do dia e progresso de contas fictícias](assets/overview.png)
 
@@ -24,6 +26,10 @@ O primeiro instalador público está em preparação.
 ![Instalador do Rewardium para Windows](assets/setup.png)
 
 </details>
+
+## Antes de conectar uma conta
+
+O Rewardium inclui recursos de automação. As [regras da Microsoft](https://www.microsoft.com/en-us/servicesagreement) limitam cada pessoa a uma conta Rewards e excluem buscas automatizadas das pesquisas válidas. O uso fora das regras pode colocar a conta e os pontos em risco.
 
 ## Privacidade
 
