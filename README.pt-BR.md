@@ -6,11 +6,13 @@ O Rewardium reúne seus pontos do Microsoft Rewards, as atividades do dia e o pr
 
 **Windows x64** · Seis idiomas · [Versões](https://github.com/Daviihh/Rewardium/releases)
 
-**[Baixar o Rewardium 4.4.0 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.4.0/Rewardium-Setup.exe)** · 67,0 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.0)
+**[Baixar o Rewardium 4.4.1 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe)** · 67,0 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1)
 
 É preciso ter o Microsoft Edge e o WebView2. Se o Chromium estiver ausente, o instalador fará o download. O instalador não tem assinatura Authenticode e o Windows pode mostrar um aviso de editor desconhecido. O Rewardium verifica as atualizações automáticas com sua própria chave pública.
 
 **Escolha o idioma** nas boas-vindas ou em **Preferências → Geral**. O painel oferece português brasileiro, inglês, espanhol, francês, alemão e italiano. Ele recarrega e guarda sua escolha. O instalador e o menu da bandeja seguem o Windows. Alguns registros e avisos técnicos continuam em português.
+
+**Som do ambiente.** Clique no alto-falante ao lado da busca para silenciar o cenário ou recuperar o volume anterior. Os avisos e os sons da mascote mantêm seus próprios volumes.
 
 **Já usa a 4.3.0?** Saia pela bandeja e abra o instalador uma vez na pasta atual. Escolha **Atualizar**. A partir da 4.3.1, o painel avisa quando há novidades e permite atualizar ou adiar sem baixar outro programa.
 
