@@ -1,44 +1,74 @@
 ![Rewardium](assets/banner.png)
 
-**English** · [Português (Brasil)](README.pt-BR.md)
+<p align="center">
+  <strong>English</strong> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a>
+</p>
 
-Rewardium brings your Microsoft Rewards points, daily activities and membership progress together in one Windows dashboard.
+<p align="center">
+  Track today’s Microsoft Rewards points and see how close you are to your next reward.
+</p>
 
-**Windows x64** · Six languages · [Releases](https://github.com/Daviihh/Rewardium/releases)
+<p align="center">
+  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe"><img src="assets/download-en.svg" width="272" alt="Download Rewardium for Windows"></a><br>
+  Windows 10 &amp; 11 · x64 · 67.0 MiB<br>
+  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1">4.4.1 release notes and SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">All releases</a>
+</p>
 
-**[Download Rewardium 4.4.1 for Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe)** · 67.0 MiB · [Setup notes and SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1)
+![Goals in Rewardium. Nico earned 148 points today and has 8,420 of 10,000 points toward a sample goal.](assets/goals-en.png)
 
-Requires Microsoft Edge and WebView2. If Chromium is missing, setup downloads it. The installer has no Windows Authenticode signature, so Windows may show an unknown publisher warning. Rewardium verifies automatic updates with its own public key.
+## How far away is your next reward?
 
-**Choose your language** on the welcome screen or under **Settings → General**. The dashboard supports Brazilian Portuguese, English, Spanish, French, German and Italian. It reloads and remembers your choice. Setup and the system tray follow Windows. Some technical messages and logs remain in Portuguese.
+In this example, Nico earned **148 points today**. Those points are already part of the **8,420** balance. That leaves **1,580 points** to reach the 10,000-point goal.
 
-**Ambient sounds.** Click the speaker next to Search to mute the scenery or restore its volume. Alerts and mascot sounds keep their own levels.
+- **Today** shows what you earned and which activities still need attention.
+- **Goals** lets you name a reward, set a target and follow the fox along the progress bar.
+- **Activity** shows which routines finished and where a session stopped.
 
-**On 4.3.0?** Exit from the system tray and run setup once in your existing folder. Choose **Update** (or its local equivalent). From 4.3.1 onward, update alerts appear inside the app. You can update or defer without running a separate tool.
+## Get started on Windows
 
-![Dashboard showing account progress and daily points with sample data](assets/overview.png)
+You’ll need Microsoft Edge and WebView2. Python is included. Setup downloads Chromium if it’s missing.
 
-## A day with Rewardium
+1. **Check the installer.** Windows may show “Unknown publisher” because the installer has no Authenticode signature. Compare its SHA-256 with the [published value](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1) before opening it.
+2. **Run `Rewardium-Setup.exe`** and choose the installation folder.
+3. **Try the guided tour** with a sample account. On a shared PC, check which Edge account Rewardium detected before using the live dashboard.
 
-- **Start with the guided tour.** Try the dashboard with sample data before connecting an account.
-- **Check your progress.** Compare today's points with your balance and see how close you are to the next membership level.
-- **Review activity.** See which scheduled routines have finished and which accounts need your attention in the Operations Center.
+> **Before using automation**
+>
+> Rewardium includes automated routines. [Microsoft’s terms](https://www.microsoft.com/en-us/servicesagreement) allow one Rewards account per person and exclude automated searches from qualifying activity. Violations can put your account and points at risk.
 
 <details>
-<summary>View the Operations Center and installer</summary>
+<summary><strong>How do I check the installer in PowerShell?</strong></summary>
 
-![Operations Center with sample activity](assets/activity.png)
+Open PowerShell in the download folder and run this command.
 
-![Rewardium setup for Windows](assets/setup.png)
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Rewardium-Setup.exe
+```
+
+Compare the full hash with the one listed for the same release. If they differ, don’t run the installer.
 
 </details>
 
-## Before connecting an account
+<details>
+<summary><strong>How do I update an existing installation?</strong></summary>
 
-Rewardium includes automation features. [Microsoft’s terms](https://www.microsoft.com/en-us/servicesagreement) allow one Rewards account per person and exclude automated searches from qualifying activity. Violations may put your account and points at risk.
+**4.3.1 or later** — Accept the in-app prompt or go to **Settings → Updates and backups**. Wait for running tasks to finish before restarting. Rewardium verifies updates with its own public key.
 
-## Privacy
+**4.3.0 or earlier in the 4.x series** — Finish running tasks and quit from the Windows system tray. Run setup once and select the folder containing `RewardsCommand.exe`. Check that the button says **Update**. A new folder creates a separate installation.
 
-The screenshots use sample data. Keep your account files, browser profiles, cookies and logs private when reporting a problem.
+</details>
 
-Rewardium is an independent, closed-source project. It is not affiliated with or endorsed by Microsoft.
+<details>
+<summary><strong>Can I change the language or mute the scenery?</strong></summary>
+
+Choose English, Brazilian Portuguese, Spanish, French, German or Italian on the welcome screen or in **Settings → General**. Setup and the tray menu follow Windows. Some technical messages remain in Portuguese.
+
+Click the speaker next to Search to mute or restore ambient sounds. Alerts and mascot sounds keep their own volume levels.
+
+</details>
+
+## Report a problem
+
+[Open an issue](https://github.com/Daviihh/Rewardium/issues) with your Rewardium version, Windows version and steps to reproduce the problem. Hide personal details in screenshots. Never upload account files, browser profiles, cookies or logs.
+
+Rewardium is an independent, closed-source project. It has no affiliation with or endorsement from Microsoft.

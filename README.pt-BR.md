@@ -1,44 +1,74 @@
 ![Rewardium](assets/banner.png)
 
-[English](README.md) · **Português (Brasil)**
+<p align="center">
+  <a href="README.md" lang="en">English</a> · <strong>Português (Brasil)</strong>
+</p>
 
-O Rewardium reúne seus pontos do Microsoft Rewards, as atividades do dia e o progresso de cada conta em um painel para Windows.
+<p align="center">
+  Veja quantos pontos você ganhou hoje no Microsoft Rewards e quanto falta para o próximo resgate.
+</p>
 
-**Windows x64** · Seis idiomas · [Versões](https://github.com/Daviihh/Rewardium/releases)
+<p align="center">
+  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe"><img src="assets/download-pt-BR.svg" width="272" alt="Baixar o Rewardium para Windows"></a><br>
+  Windows 10 e 11 · x64 · 67,0 MiB<br>
+  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1">Novidades da 4.4.1 e SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">Todas as versões</a>
+</p>
 
-**[Baixar o Rewardium 4.4.1 para Windows](https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe)** · 67,0 MiB · [Instalação e SHA-256](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1)
+![Metas no Rewardium. No exemplo, Nico ganhou 148 pontos hoje e já tem 8.420 dos 10.000 pontos da meta.](assets/goals-pt-BR.png)
 
-É preciso ter o Microsoft Edge e o WebView2. Se o Chromium estiver ausente, o instalador fará o download. O instalador não tem assinatura Authenticode e o Windows pode mostrar um aviso de editor desconhecido. O Rewardium verifica as atualizações automáticas com sua própria chave pública.
+## Quanto falta para o próximo resgate?
 
-**Escolha o idioma** nas boas-vindas ou em **Preferências → Geral**. O painel oferece português brasileiro, inglês, espanhol, francês, alemão e italiano. Ele recarrega e guarda sua escolha. O instalador e o menu da bandeja seguem o Windows. Alguns registros e avisos técnicos continuam em português.
+Neste exemplo, Nico ganhou **148 pontos hoje**. Eles já estão incluídos no saldo de **8.420 pontos**. Para chegar à meta de 10.000, faltam **1.580 pontos**.
 
-**Som do ambiente.** Clique no alto-falante ao lado da busca para silenciar o cenário ou recuperar o volume anterior. Os avisos e os sons da mascote mantêm seus próprios volumes.
+- Em **Hoje**, confira o ganho do dia e as atividades pendentes.
+- Em **Metas**, dê um nome à recompensa, defina o valor em pontos e acompanhe a raposa na barra de progresso.
+- Em **Atividade**, veja quais rotinas terminaram e onde uma execução parou.
 
-**Já usa a 4.3.0?** Saia pela bandeja e abra o instalador uma vez na pasta atual. Escolha **Atualizar**. A partir da 4.3.1, o painel avisa quando há novidades e permite atualizar ou adiar sem baixar outro programa.
+## Primeiros passos no Windows
 
-![Painel com pontos do dia e progresso de contas fictícias](assets/overview.png)
+Você precisa do Microsoft Edge e do WebView2. O Python já vem no pacote. Se faltar o Chromium, o instalador faz o download.
 
-## Um dia com o Rewardium
+1. **Confira o instalador.** O Windows pode mostrar “Editor desconhecido” porque o arquivo não tem assinatura Authenticode. Compare o SHA-256 com o [valor publicado](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1) antes de abrir.
+2. **Abra o `Rewardium-Setup.exe`** e escolha a pasta de instalação.
+3. **Experimente o modo Treino** com uma conta fictícia. Em um PC compartilhado, confira qual conta do Edge o Rewardium reconheceu antes de usar o painel real.
 
-- **Comece pelo guia.** Explore o painel com dados de exemplo antes de conectar uma conta.
-- **Acompanhe seu progresso.** Compare os pontos de hoje com o saldo e veja quanto falta para o próximo nível.
-- **Confira as atividades.** Na Central de Operações, veja quais rotinas agendadas terminaram e quais contas precisam de atenção.
+> **Antes de usar a automação**
+>
+> O Rewardium inclui rotinas automáticas. As [regras da Microsoft](https://www.microsoft.com/pt-br/servicesagreement) permitem uma conta Rewards por pessoa e excluem buscas automatizadas das pesquisas válidas. Descumprir essas regras pode colocar sua conta e seus pontos em risco.
 
 <details>
-<summary>Ver a Central de Operações e o instalador</summary>
+<summary><strong>Como conferir o instalador pelo PowerShell?</strong></summary>
 
-![Central de Operações com atividades de exemplo](assets/activity.png)
+Abra o PowerShell na pasta do download e execute o comando abaixo.
 
-![Instalador do Rewardium para Windows](assets/setup.png)
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Rewardium-Setup.exe
+```
+
+Compare o código completo com o publicado para a mesma versão. Se houver diferença, não execute o instalador.
 
 </details>
 
-## Antes de conectar uma conta
+<details>
+<summary><strong>Como atualizo o Rewardium sem perder meus perfis?</strong></summary>
 
-O Rewardium inclui recursos de automação. As [regras da Microsoft](https://www.microsoft.com/en-us/servicesagreement) limitam cada pessoa a uma conta Rewards e excluem buscas automatizadas das pesquisas válidas. O uso fora das regras pode colocar a conta e os pontos em risco.
+**Da 4.3.1 em diante** — Aceite o aviso do painel ou acesse **Preferências → Atualizações e backups**. Aguarde o fim das tarefas antes de reiniciar. O Rewardium verifica as atualizações com sua própria chave pública.
 
-## Privacidade
+**4.3.0 ou anterior da série 4** — Termine as tarefas e escolha **Sair** na bandeja do Windows. Abra o instalador uma vez e selecione a pasta que contém `RewardsCommand.exe`. Confira se o botão diz **Atualizar**. Uma pasta nova cria uma instalação separada.
 
-As imagens usam dados fictícios. Ao relatar um problema, mantenha em sigilo os arquivos de conta, perfis do navegador, cookies e registros de atividade.
+</details>
+
+<details>
+<summary><strong>Como mudar o idioma ou silenciar o cenário?</strong></summary>
+
+Escolha português brasileiro, inglês, espanhol, francês, alemão ou italiano nas boas-vindas ou em **Preferências → Geral**. O instalador e o menu da bandeja seguem o idioma do Windows. Alguns avisos técnicos continuam em português.
+
+Clique no alto-falante ao lado da busca para silenciar o cenário ou recuperar o volume anterior. Os avisos e os sons da mascote mantêm seus próprios volumes.
+
+</details>
+
+## Encontrou um problema?
+
+[Relate o problema no GitHub](https://github.com/Daviihh/Rewardium/issues) com as versões do Rewardium e do Windows e os passos para reproduzir o erro. Oculte dados pessoais nas capturas. Nunca envie arquivos de conta, perfis do navegador, cookies ou registros de atividade.
 
 O Rewardium é um projeto independente de código fechado, sem vínculo ou endosso da Microsoft.
