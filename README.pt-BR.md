@@ -9,10 +9,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe"><img src="assets/download-pt-BR.svg" width="272" alt="Baixar o Rewardium para Windows"></a><br>
-  Windows 10 e 11 · x64 · 67,0 MiB<br>
-  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1">Novidades da 4.4.1 e SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">Todas as versões</a>
+  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.9.0/Rewardium-Setup.exe"><img src="assets/download-pt-BR.svg" width="272" alt="Baixar o Rewardium para Windows"></a><br>
+  Windows 10 e 11 · x64 · 67,3 MiB<br>
+  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0">Novidades da 4.9.0 e SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">Todas as versões</a>
 </p>
+
+**Novidade da 4.9.0** · Em **Preferências → Agendamento**, escolha quando o Autopilot verifica o progresso e se quer ouvir um aviso ao concluir o dia. [Confira as informações de segurança](https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0) antes de instalar.
 
 ![Metas no Rewardium. No exemplo, Nico ganhou 148 pontos hoje e já tem 8.420 dos 10.000 pontos da meta.](assets/goals-pt-BR.png)
 
@@ -28,7 +30,7 @@ Neste exemplo, Nico ganhou **148 pontos hoje**. Eles já estão incluídos no sa
 
 Você precisa do Microsoft Edge e do WebView2. O Python já vem no pacote. Se faltar o Chromium, o instalador faz o download.
 
-1. **Confira o instalador.** O Windows pode mostrar “Editor desconhecido” porque o arquivo não tem assinatura Authenticode. Compare o SHA-256 com o [valor publicado](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1) antes de abrir.
+1. **Confira o instalador.** O Windows pode mostrar “Editor desconhecido” porque o arquivo não tem assinatura Authenticode. Compare o SHA-256 com o [valor publicado](https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0) antes de abrir.
 2. **Abra o `Rewardium-Setup.exe`** e escolha a pasta de instalação.
 3. **Experimente o modo Treino** com uma conta fictícia. Em um PC compartilhado, confira qual conta do Edge o Rewardium reconheceu antes de usar o painel real.
 

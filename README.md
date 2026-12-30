@@ -9,10 +9,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.4.1/Rewardium-Setup.exe"><img src="assets/download-en.svg" width="272" alt="Download Rewardium for Windows"></a><br>
-  Windows 10 &amp; 11 · x64 · 67.0 MiB<br>
-  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1">4.4.1 release notes and SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">All releases</a>
+  <a href="https://github.com/Daviihh/Rewardium/releases/download/v4.9.0/Rewardium-Setup.exe"><img src="assets/download-en.svg" width="272" alt="Download Rewardium for Windows"></a><br>
+  Windows 10 &amp; 11 · x64 · 67.3 MiB<br>
+  <a href="https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0">4.9.0 release notes and SHA-256</a> · <a href="https://github.com/Daviihh/Rewardium/releases">All releases</a>
 </p>
+
+**New in 4.9.0** · In **Settings → Schedule**, choose when Autopilot checks progress and whether to play a sound when all selected accounts finish. [Review the installer security notes](https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0) before installing.
 
 ![Goals in Rewardium. Nico earned 148 points today and has 8,420 of 10,000 points toward a sample goal.](assets/goals-en.png)
 
@@ -28,7 +30,7 @@ In this example, Nico earned **148 points today**. Those points are already part
 
 You’ll need Microsoft Edge and WebView2. Python is included. Setup downloads Chromium if it’s missing.
 
-1. **Check the installer.** Windows may show “Unknown publisher” because the installer has no Authenticode signature. Compare its SHA-256 with the [published value](https://github.com/Daviihh/Rewardium/releases/tag/v4.4.1) before opening it.
+1. **Check the installer.** Windows may show “Unknown publisher” because the installer has no Authenticode signature. Compare its SHA-256 with the [published value](https://github.com/Daviihh/Rewardium/releases/tag/v4.9.0) before opening it.
 2. **Run `Rewardium-Setup.exe`** and choose the installation folder.
 3. **Try the guided tour** with a sample account. On a shared PC, check which Edge account Rewardium detected before using the live dashboard.
 
